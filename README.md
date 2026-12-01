@@ -1,7 +1,8 @@
 # Pitch the 1 kg High-Protein Pizza
 
-[![make.fun](https://make.fun/badge/competition/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
-[![make.fun entry](https://make.fun/badge/entry/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
+[![make.fun](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0.svg)](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
+[![make.fun rank](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/daring-falcon-58/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/rank.svg)](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
+[![make.fun reward](https://make.fun/badge/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/daring-falcon-58/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0/reward.svg)](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 One short pitch for a 1 kg high-protein pizza — [the competition](https://make.fun/c/u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0) ($2 winner-take-all, program/v1). `main.py` writes the pitch deterministically to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`).
